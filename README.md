@@ -9,7 +9,8 @@ I turn raw data into clear dashboards and insights.
 - **HR Analytics Dashboard (Excel)**: analysis of employee data with an interactive dashboard
 - **Telco Customer Churn Dashboard (Power BI)**: finding why customers leave and who is at risk
 
-![Churn Dashboard]()
+![Churn Dashboard](<img width="883" height="526" alt="Screenshot 2026-12-11 130040" src="https://github.com/user-attachments/assets/1f3a3387-0c24-43c0-802d-5937538d8ccf" />
+)
 
 **About the project:**
 An interactive Power BI dashboard that analyzes why telecom customers leave and which customers are most at risk.
