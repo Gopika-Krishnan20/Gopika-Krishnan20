@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi, I'm Gopika 👋
 
-<!--
-**Gopika-Krishnan20/Gopika-Krishnan20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst in the making | Excel • Power BI • SQL
 
-Here are some ideas to get you started:
+## About me
+I turn raw data into clear dashboards and insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **HR Analytics Dashboard (Excel)**: analysis of employee data with an interactive dashboard
+- **Telco Customer Churn Dashboard (Power BI)**: finding why customers leave and who is at risk
+
+## Skills
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-0078D4?style=for-the-badge)
+![Data Visualization](https://img.shields.io/badge/Data_Visualization-E97627?style=for-the-badge)
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-6A1B9A?style=for-the-badge)
+![Pivot Table](https://img.shields.io/badge/Pivot_Table-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Dashboard Creation](https://img.shields.io/badge/Dashboard_Creation-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+## Contact
+LinkedIn: www.linkedin.com/in/gopika-t-p
